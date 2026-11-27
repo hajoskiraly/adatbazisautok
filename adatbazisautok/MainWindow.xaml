@@ -1,0 +1,33 @@
+﻿<Window x:Class="adatbazisautok.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:adatbazisautok"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <RichTextBox x:Name="richtextbox" Margin="10,10,334,118" TextChanged="RichTextBox_TextChanged">
+            <FlowDocument>
+                <Paragraph>
+                    <Run Text=""/>
+                </Paragraph>
+            </FlowDocument>
+        </RichTextBox>
+        <Button x:Name="csatlakozasgomb" Content="csatlakozas" HorizontalAlignment="Left" Margin="565,31,0,0" VerticalAlignment="Top" Click="Button_Click"/>
+        <Label Content="rendszam" HorizontalAlignment="Left" Margin="535,72,0,0" VerticalAlignment="Top"/>
+        <Label Content="markanev" HorizontalAlignment="Left" Margin="534,119,0,0" VerticalAlignment="Top"/>
+        <Label Content="szin" HorizontalAlignment="Left" Margin="550,150,0,0" VerticalAlignment="Top"/>
+        <Label Content="szin" HorizontalAlignment="Left" Margin="541,244,0,0" VerticalAlignment="Top"/>
+        <Label Content="marka" HorizontalAlignment="Left" Margin="534,316,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="rendszamtext" HorizontalAlignment="Left" Margin="623,76,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="markaazonos" HorizontalAlignment="Left" Margin="597,316,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="szinazonos" HorizontalAlignment="Left" Margin="597,248,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="szintext" HorizontalAlignment="Left" Margin="623,154,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="markatext" HorizontalAlignment="Left" Margin="623,123,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <Button x:Name="szinazonosbutton" Content="azonos" HorizontalAlignment="Left" Margin="597,288,0,0" VerticalAlignment="Top"/>
+        <Button x:Name="markaazonosbutton" Content="azonos" HorizontalAlignment="Left" Margin="597,356,0,0" VerticalAlignment="Top" Click="markaazonosbutton_Click"/>
+        <Button x:Name="felvetelbutton" Content="felvesz" HorizontalAlignment="Left" Margin="666,183,0,0" VerticalAlignment="Top" Click="Button_Click_1"/>
+
+    </Grid>
+</Window>
